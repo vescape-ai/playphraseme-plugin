@@ -1,0 +1,22 @@
+{
+  "name": "playphraseme",
+  "displayName": "PlayPhrase.me — movie clip English (potapenko skill wrap)",
+  "version": "0.1.0",
+  "description": "Wraps (forks) potapenko's PlayPhrase.me skill (github.com/potapenko/playphraseme-skill, MIT, © PlayPhrase.me) for Grok Bot / Cursor agents: answers English-learning questions with verified Common Phrases/Common Words from the public, keyless PlayPhrase.me Learning API and shareable links to hear each phrase in real movie and TV clips. No API key, no downloads, no private endpoints.",
+  "author": {
+    "name": "Vescape"
+  },
+  "homepage": "https://github.com/vescape-ai/playphraseme-plugin",
+  "repository": "https://github.com/vescape-ai/playphraseme-plugin",
+  "license": "MIT",
+  "keywords": [
+    "playphrase",
+    "english",
+    "language-learning",
+    "movie-clips",
+    "phrases",
+    "vocabulary",
+    "pronunciation"
+  ],
+  "skills": "./skills/"
+}

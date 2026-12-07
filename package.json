@@ -1,0 +1,20 @@
+{
+  "name": "playphraseme-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Grok Bot / Cursor Agent Plugin that wraps potapenko's playphraseme-skill (MIT).",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test",
+    "validate": "node scripts/validate-plugin.mjs",
+    "smoke": "node scripts/live-smoke.mjs",
+    "sync-hashes": "node scripts/sync-hashes.mjs"
+  },
+  "devDependencies": {
+    "ajv": "8.20.0"
+  }
+}

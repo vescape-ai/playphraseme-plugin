@@ -1,0 +1,15 @@
+PlayPhrase.me skill
+-------------------
+skills/playphraseme/ is copied unmodified from potapenko/playphraseme-skill
+https://github.com/potapenko/playphraseme-skill
+commit 1aa1080f4710dda868d8136907fd687ee4f4c9a4 (2026-11-06)
+Copyright (c) 2026 PlayPhrase.me — MIT License (full text in LICENSE).
+
+Plugin packaging
+----------------
+plugin.json, .cursor-plugin/, scripts/, test/, README.md, UPSTREAM.json and
+the CI workflow are Copyright (c) 2026 Vescape and are released under the
+same MIT License terms as LICENSE.
+
+This plugin is not affiliated with or endorsed by PlayPhrase.me.
+The PlayPhrase.me name and service belong to their owners.

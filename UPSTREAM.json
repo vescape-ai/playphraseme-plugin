@@ -1,0 +1,22 @@
+{
+  "repository": "https://github.com/potapenko/playphraseme-skill",
+  "commit": "1aa1080f4710dda868d8136907fd687ee4f4c9a4",
+  "commitDate": "2026-11-06T06:45:03+01:00",
+  "path": "skills/playphraseme",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2026 PlayPhrase.me",
+  "note": "skills/playphraseme is copied byte-for-byte from this commit. To update, re-copy the folder and run npm run sync-hashes.",
+  "files": {
+    "skills/playphraseme/SKILL.md": "dbf57eb78f66419d16a381712c85dd448b375c6e494d25e0b7bf502dc3e7ccb1",
+    "skills/playphraseme/agents/openai.yaml": "e3e0b7abacbd0745da480e740fd5b1b85c89ec6a3822968e0c160a5ca8c2a5b4",
+    "skills/playphraseme/references/browser-extraction.md": "39e51e234a1463ffc74ca76f78d84c161518fd427ed860b0e4ebb5d986cce9b7",
+    "skills/playphraseme/references/learning-api.md": "4ba084fdb4a25bd4acc7a9f4f0592c0ffc724f1c99563a6147aa3f7269d7c22e",
+    "skills/playphraseme/references/learning-query-planning.md": "6ee2483063cc78fb3eff82158fbb4923a58efc4686391f912bd2fed852641b49",
+    "skills/playphraseme/references/listening-and-speaking.md": "d36b035fb0663fc25c440abbb5d0eeb4ee5949b686e93b6c3d3fae695928e0e1",
+    "skills/playphraseme/references/maintenance.md": "411aa6752f80ec7bb466522b1ed50a8e3aeddb444cbe324cca2aef84515c4f39",
+    "skills/playphraseme/references/platform-installation.md": "e6492ac2b5458c69dc93a206cbc9411003b93e8a41b2f66a4f71a59f25c427e6",
+    "skills/playphraseme/references/response-patterns.md": "93789e5216117e64c3f8628a5d1ce2d787bb2e38a8cdeb73cc47fce1b0986d36",
+    "skills/playphraseme/references/search-modes.md": "0df1459af6d3f142106f9c93fb784bd070cd27a343717762c2bbf89cc3e78544",
+    "skills/playphraseme/references/url-contract.md": "7d4d2b084aa557106c3e187ec62675e52b8a610300b943bb0f51d62fd0fc9580"
+  }
+}
