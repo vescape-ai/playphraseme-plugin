@@ -127,4 +127,3 @@ patterns for unsuccessful listening links.
 For installation details, read
 [platform installation](references/platform-installation.md). For contract or
 release maintenance, read [maintenance](references/maintenance.md).
-tamper
