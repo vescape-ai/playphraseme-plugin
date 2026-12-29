@@ -11,6 +11,27 @@
 
 API 키, 변수, MCP 서버, `npm install`이 필요 없습니다. 플러그인은 스킬 하나(`skills/playphraseme`)만 담고 있습니다.
 
+### Claude Code
+
+```text
+/plugin marketplace add vescape-ai/playphraseme-plugin
+/plugin install playphraseme@playphraseme-plugin
+```
+
+```bash
+claude plugin marketplace add vescape-ai/playphraseme-plugin
+claude plugin install playphraseme@playphraseme-plugin
+```
+
+### Codex CLI
+
+```bash
+codex plugin marketplace add vescape-ai/playphraseme-plugin
+codex plugin add playphraseme@playphraseme-plugin
+```
+
+Codex CLI 안에서 `/plugins`로 설치할 수도 있으며, 설치 후 새 세션을 시작합니다. 스킬 전용 플러그인이므로 추가 설정 없이 그대로 동작합니다.
+
 ## 하는 일
 
 - 표현 뜻, 뉘앙스 비교, 더 자연스러운 표현, 상황별 영어, 어휘, 문법, 발음, 요청 시 연습
